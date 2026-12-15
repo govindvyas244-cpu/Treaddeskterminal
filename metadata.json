@@ -1,0 +1,6 @@
+{
+  "name": "KoshLedger — INR Wallet & Withdrawal Management",
+  "description": "Precision INR client wallet, immutable transaction ledger, and administrative withdrawal payout management console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
